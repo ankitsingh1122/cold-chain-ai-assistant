@@ -12,13 +12,13 @@ End-to-end agentic AI dispatch console built with **LangGraph (ReAct)**, bridgin
 ## Tech Stack
 Python | LangGraph | ReAct Agents | SQL Server | Vector RAG | Streamlit | GitHub Actions | AWS EC2
 
-## Planned Project Structure
+## Project Structure
 - app.py — Streamlit dispatch console UI
-- agent/ — LangGraph ReAct workflow & tool definitions
-- rag/ — SOP ingestion & vector retrieval pipeline
-- db/ — SQL Server connectors, RBAC & audit logging
-- .github/workflows/ — GitHub Actions CI/CD deployment
-- requirements.txt
+- agent.py — LangGraph ReAct workflow & tool definitions
+- db.py — SQL Server / SQLite connectors, RBAC & audit logging
+- rag_sop.py — SOP ingestion & vector retrieval pipeline
+- requirements.txt — Python dependencies
+- .env.example — Environment variable template
 
 ## Setup
 Install dependencies from requirements.txt, configure environment variables (.env) for your LLM API, weather API, and SQL Server, then run streamlit run app.py.
